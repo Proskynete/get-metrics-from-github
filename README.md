@@ -38,7 +38,7 @@
 We need the following things:
 
 - [Python](https://www.python.org/)
-- [pytz](https://pypi.org/project/pytz/)
+- Dependencies: `pip install -r requirements.txt` ([requests](https://pypi.org/project/requests/), [python-dateutil](https://pypi.org/project/python-dateutil/), [pytz](https://pypi.org/project/pytz/))
 - Create a personal access token in your Github account
 - Know the name of the organization: `Example: Proskynete`
 - Know the name of the repository you want to analyze. `Example: vertical-timeline-component-react`
